@@ -1,0 +1,117 @@
+[
+  {
+    "file": "docs/start.md",
+    "title": "Start here",
+    "part": "Guide"
+  },
+  {
+    "file": "docs/foreword.md",
+    "title": "Reading the foreword and the two projects",
+    "part": "Guide"
+  },
+  {
+    "file": "docs/am-01.md",
+    "title": "AM 1. Overview of AM",
+    "part": "AM · Mathematical discovery"
+  },
+  {
+    "file": "docs/am-02.md",
+    "title": "AM 2. An example of concept discovery",
+    "part": "AM · Mathematical discovery"
+  },
+  {
+    "file": "docs/am-03.md",
+    "title": "AM 3. Managing an agenda",
+    "part": "AM · Mathematical discovery"
+  },
+  {
+    "file": "docs/am-04.md",
+    "title": "AM 4. Heuristics for directing discovery",
+    "part": "AM · Mathematical discovery"
+  },
+  {
+    "file": "docs/am-05.md",
+    "title": "AM 5. What a concept record contains",
+    "part": "AM · Mathematical discovery"
+  },
+  {
+    "file": "docs/am-06.md",
+    "title": "AM 6. Results and experimental variants",
+    "part": "AM · Mathematical discovery"
+  },
+  {
+    "file": "docs/am-07.md",
+    "title": "AM 7. What the experiments warrant",
+    "part": "AM · Mathematical discovery"
+  },
+  {
+    "file": "docs/am-app-01.md",
+    "title": "AM Appendix 1. Concept-record samples",
+    "part": "AM · Appendices"
+  },
+  {
+    "file": "docs/am-app-02.md",
+    "title": "AM Appendix 2. A heuristic inventory",
+    "part": "AM · Appendices"
+  },
+  {
+    "file": "docs/am-app-03.md",
+    "title": "AM Appendix 3. Analyzing a run trace",
+    "part": "AM · Appendices"
+  },
+  {
+    "file": "docs/am-app-04.md",
+    "title": "AM Appendix 4. Using the bibliography",
+    "part": "AM · Appendices"
+  },
+  {
+    "file": "docs/tei-01.md",
+    "title": "TEIRESIAS 1. Maintaining an expert program",
+    "part": "TEIRESIAS · Meta-level knowledge"
+  },
+  {
+    "file": "docs/tei-02.md",
+    "title": "TEIRESIAS 2. The rule system underneath",
+    "part": "TEIRESIAS · Meta-level knowledge"
+  },
+  {
+    "file": "docs/tei-03.md",
+    "title": "TEIRESIAS 3. Making reasoning inspectable",
+    "part": "TEIRESIAS · Meta-level knowledge"
+  },
+  {
+    "file": "docs/tei-04.md",
+    "title": "TEIRESIAS 4. Acquiring and maintaining know-how",
+    "part": "TEIRESIAS · Meta-level knowledge"
+  },
+  {
+    "file": "docs/tei-05.md",
+    "title": "TEIRESIAS 5. Introduction to knowledge revision",
+    "part": "TEIRESIAS · Meta-level knowledge"
+  },
+  {
+    "file": "docs/tei-06.md",
+    "title": "TEIRESIAS 6. Type-aware acquisition",
+    "part": "TEIRESIAS · Meta-level knowledge"
+  },
+  {
+    "file": "docs/tei-07.md",
+    "title": "TEIRESIAS 7. Representing strategies",
+    "part": "TEIRESIAS · Meta-level knowledge"
+  },
+  {
+    "file": "docs/tei-08.md",
+    "title": "TEIRESIAS 8. Conclusions and next steps",
+    "part": "TEIRESIAS · Meta-level knowledge"
+  },
+  {
+    "file": "docs/references.md",
+    "title": "TEIRESIAS References navigation",
+    "part": "TEIRESIAS · Meta-level knowledge"
+  },
+  {
+    "file": "docs/review.md",
+    "title": "Cross-part review",
+    "part": "Guide"
+  }
+]
